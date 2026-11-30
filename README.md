@@ -13,8 +13,3 @@ A Swift Package for rendering Markdown, HTML, and mixed content in SwiftUI using
 ## Entry Points
 
 - `MixedMarkdownView`: renders mixed Markdown and HTML content
-
-## Requirements
-
-- macOS 14+
-- Swift 6
